@@ -1,25 +1,10 @@
 # breizhwatch
 
-Veille technologique : liens vers des produits, classés par mois puis par modèle de prix
-(**Open source** · **Essai gratuit** · **Propriétaire**), avec des tags.
+**Discovering AI stuff day by day.**
+**À la découverte de l'IA, jour après jour.**
 
-## 2026-11 (novembre)
+Products and tools, sorted by month, by pricing model (open source, free trial, proprietary) and tagged.
+Produits et outils, classés par mois, par modèle de prix (open source, essai gratuit, propriétaire) et tagués.
 
-### Open source
-
-| Produit | Description | Licence | Tags |
-|---|---|---|---|
-| [goose](https://github.com/aaif-goose/goose) | Agent IA open source et extensible : installe, exécute, modifie et teste du code, avec n'importe quel LLM | Apache-2.0 | `agent-ia` `mcp` `acp` `cli` |
-| [OpenWork](https://openworklabs.com/) | Application desktop d'agent IA (macOS, Windows, Linux), alternative open source à Claude Cowork ; n'importe quel modèle, vos propres clés ; partage de skills et MCP en équipe | open source | `agent-ia` `desktop` `mcp` `skills` `équipe` |
-| [ECC](https://github.com/affaan-m/ecc) | Système d'optimisation des harnais d'agents : skills, instincts, mémoire, sécurité, pour Claude Code, Codex, Opencode, Cursor… | MIT | `claude-code` `agent-ia` `skills` `mémoire` `devtools` |
-| [badumching](https://github.com/sdras/badumching) | Petite application de productivité hebdomadaire (Sarah Drasner) | Apache-2.0 | `productivité` `app` |
-
-### Essai gratuit
-
-| Produit | Description | Licence | Tags |
-|---|---|---|---|
-| [pen.dev](https://www.pen.dev/) | Canevas de design avec agents (Claude, ChatGPT) : on conçoit, on peaufine sur le canevas, on renvoie au code ; version web gratuite à l'essai | propriétaire | `design` `agent-ia` `canevas` `design-to-code` |
-
-### Propriétaire
-
-_Rien ce mois-ci._
+- 🇬🇧 [English](README.en.md)
+- 🇫🇷 [Français](README.fr.md)
