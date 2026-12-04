@@ -5,6 +5,22 @@
 Tech watch: links to products, sorted by month then by pricing model
 (**Open source** · **Free trial** · **Proprietary**), with tags.
 
+## 2026-12 (December)
+
+### Open source
+
+| Product | Description | License | Tags |
+|---|---|---|---|
+| [Happier](https://github.com/happier-dev/happier) | Web, desktop and mobile client that orchestrates coding agents (Claude Code, Codex, OpenCode, Cursor…) across devices, end-to-end encrypted ([article](https://www.opensourceprojects.dev/post/happier)) | MIT | `ai-agent` `orchestration` `claude-code` `mobile` `worktrees` |
+
+### Free trial
+
+_Nothing yet._
+
+### Proprietary
+
+_Nothing yet._
+
 ## 2026-11 (November)
 
 ### Open source

@@ -5,6 +5,22 @@
 Veille technologique : liens vers des produits, classés par mois puis par modèle de prix
 (**Open source** · **Essai gratuit** · **Propriétaire**), avec des tags.
 
+## 2026-12 (décembre)
+
+### Open source
+
+| Produit | Description | Licence | Tags |
+|---|---|---|---|
+| [Happier](https://github.com/happier-dev/happier) | Client web, desktop et mobile qui orchestre des agents de code (Claude Code, Codex, OpenCode, Cursor…) sur plusieurs appareils, chiffré de bout en bout ([article](https://www.opensourceprojects.dev/post/happier)) | MIT | `agent-ia` `orchestration` `claude-code` `mobile` `worktrees` |
+
+### Essai gratuit
+
+_Rien pour l'instant._
+
+### Propriétaire
+
+_Rien pour l'instant._
+
 ## 2026-11 (novembre)
 
 ### Open source
