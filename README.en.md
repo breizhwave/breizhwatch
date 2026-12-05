@@ -12,6 +12,7 @@ Tech watch: links to products, sorted by month then by pricing model
 | Product | Description | License | Tags |
 |---|---|---|---|
 | [Happier](https://github.com/happier-dev/happier) | Web, desktop and mobile client that orchestrates coding agents (Claude Code, Codex, OpenCode, Cursor…) across devices, end-to-end encrypted ([article](https://www.opensourceprojects.dev/post/happier)) | MIT | `ai-agent` `orchestration` `claude-code` `mobile` `worktrees` |
+| [T3 Code](https://github.com/pingdotgg/t3code) | Control Claude Code, Codex and more coding agents from any computer or phone ([site](https://t3.codes)) | MIT | `ai-agent` `orchestration` `claude-code` `mobile` |
 
 ### Free trial
 

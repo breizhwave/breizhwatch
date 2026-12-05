@@ -12,6 +12,7 @@ Veille technologique : liens vers des produits, classés par mois puis par modè
 | Produit | Description | Licence | Tags |
 |---|---|---|---|
 | [Happier](https://github.com/happier-dev/happier) | Client web, desktop et mobile qui orchestre des agents de code (Claude Code, Codex, OpenCode, Cursor…) sur plusieurs appareils, chiffré de bout en bout ([article](https://www.opensourceprojects.dev/post/happier)) | MIT | `agent-ia` `orchestration` `claude-code` `mobile` `worktrees` |
+| [T3 Code](https://github.com/pingdotgg/t3code) | Piloter Claude Code, Codex et d'autres agents de code depuis n'importe quel ordinateur ou téléphone ([site](https://t3.codes)) | MIT | `agent-ia` `orchestration` `claude-code` `mobile` |
 
 ### Essai gratuit
 
